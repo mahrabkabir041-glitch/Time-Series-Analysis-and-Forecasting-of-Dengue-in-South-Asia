@@ -1,0 +1,5 @@
+model,rank_RMSE_log,rank_RMSE,adequate_in_all_series,beats_seasonal_naive_RMSE_log,mean_rank_WIS_log (3 interval models)
+ARIMA,2.2,1.8,False,3,1.8
+SARIMA,2.2,2.8,True,5,2.0
+Prophet,2.8,2.4,False,4,2.2
+XGBoost,2.8,3.0,False,3,

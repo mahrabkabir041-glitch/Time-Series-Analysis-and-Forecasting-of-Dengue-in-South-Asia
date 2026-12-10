@@ -1,0 +1,22 @@
+method,season,observed_peak,forecast_peak,peak_err_months,observed_onset,forecast_onset,peak_size_ratio_obs_to_fc
+SARIMA (Gaussian),"2025 (Apr-Dec), all months",Nov 2025,Oct 2025,-1,Jul 2025,Jul 2025,1.1072294327232461
+SARIMA (Gaussian),"2025 (Apr-Dec), official months only",Oct 2025,Oct 2025,0,n/a (months missing),n/a (months missing),1.0162953668199513
+SARIMA (Gaussian),"2026 (Jan-Oct), official, censored",Oct 2026,Oct 2026,0,Aug 2026,Jul 2026,3.7658015197408994
+SARIMA (recalibrated),"2025 (Apr-Dec), all months",Nov 2025,Oct 2025,-1,Jul 2025,Jul 2025,1.1072294327232461
+SARIMA (recalibrated),"2025 (Apr-Dec), official months only",Oct 2025,Oct 2025,0,n/a (months missing),n/a (months missing),1.0162953668199513
+SARIMA (recalibrated),"2026 (Jan-Oct), official, censored",Oct 2026,Oct 2026,0,Aug 2026,Jul 2026,3.7658015197408994
+ARIMA,"2025 (Apr-Dec), all months",Nov 2025,Apr 2025,-7,Jul 2025,Apr 2025,109.2603326408794
+ARIMA,"2025 (Apr-Dec), official months only",Oct 2025,Jul 2025,-3,n/a (months missing),n/a (months missing),230.09628913892482
+ARIMA,"2026 (Jan-Oct), official, censored",Oct 2026,Jun 2026,-4,Aug 2026,Jan 2026,466.5906039697355
+State-space (local level),"2025 (Apr-Dec), all months",Nov 2025,Sep 2025,-2,Jul 2025,Jul 2025,0.8258899360594341
+State-space (local level),"2025 (Apr-Dec), official months only",Oct 2025,Sep 2025,-1,n/a (months missing),n/a (months missing),0.7580616001654149
+State-space (local level),"2026 (Jan-Oct), official, censored",Oct 2026,Sep 2026,-1,Aug 2026,Jul 2026,1.9753096301470723
+Negative binomial AR,"2025 (Apr-Dec), all months",Nov 2025,Sep 2025,-2,Jul 2025,Jul 2025,0.7236822700056036
+Negative binomial AR,"2025 (Apr-Dec), official months only",Oct 2025,Sep 2025,-1,n/a (months missing),n/a (months missing),0.6642480016517707
+Negative binomial AR,"2026 (Jan-Oct), official, censored",Oct 2026,Sep 2026,-1,Aug 2026,Jul 2026,2.694693817969493
+Prophet,"2025 (Apr-Dec), all months",Nov 2025,Sep 2025,-2,Jul 2025,Jul 2025,0.611950385415798
+Prophet,"2025 (Apr-Dec), official months only",Oct 2025,Sep 2025,-1,n/a (months missing),n/a (months missing),0.5616923855538525
+Prophet,"2026 (Jan-Oct), official, censored",Oct 2026,Sep 2026,-1,Aug 2026,Jul 2026,0.8985834657292776
+Seasonal naive,"2025 (Apr-Dec), all months",Nov 2025,Oct 2025,-1,Jul 2025,Sep 2025,0.7945529324136146
+Seasonal naive,"2025 (Apr-Dec), official months only",Oct 2025,Oct 2025,0,n/a (months missing),n/a (months missing),0.7292982285695782
+Seasonal naive,"2026 (Jan-Oct), official, censored",Oct 2026,Oct 2026,0,Aug 2026,Sep 2026,1.7934518604877105

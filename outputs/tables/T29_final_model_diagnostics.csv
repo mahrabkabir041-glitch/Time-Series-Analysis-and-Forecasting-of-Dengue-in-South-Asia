@@ -1,0 +1,23 @@
+,value
+model,Final SARIMA
+spec,"(1, 0, 0)x(0, 1, 1, 12)"
+n_resid,171
+converged,True
+AIC,439.5891938120036
+AICc,439.7329063868539
+BIC,449.01418448151156
+n_arma_params,2
+nonsignificant_params,[]
+min_AR_root_modulus,1.1087893136435856
+min_MA_root_modulus,1.0257138746194243
+closest_AR_MA_root_gap,0.08307543902415992
+LB_p_lag12,0.5994909443492549
+LB_p_lag24,0.26334677297221526
+JB_p,3.7548322578012576e-17
+skewness,0.16676084414847503
+kurtosis,6.241166009188468
+ARCH_LM_p,0.1330673234926658
+resid_mean,0.14149770963638209
+resid_mean_t_p,0.03648255417754349
+n_std_resid_gt3,3
+std_resid_gt3_dates,"['2011-06', '2011-11', '2012-12']"

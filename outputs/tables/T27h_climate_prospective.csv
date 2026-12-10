@@ -1,0 +1,3 @@
+model,covariates,n_official,RMSE,RMSE_log,median_obs_to_forecast,LR_full_2010_2026,LR_p_full_2010_2026,coefs_full_2010_2026
+SARIMA,none,15,13783.306543354842,0.8433583999276365,2.078861764205311,0.682964096413059,0.7107162261362464,rain_mm_lag1 -0.017 (p=0.723); temp_c_lag1 0.045 (p=0.534)
+SARIMA + climate (observed future climate),"(('rain_mm', 1), ('temp_c', 1))",15,13704.561069300404,0.859610932167293,2.176183089532446,0.682964096413059,0.7107162261362464,rain_mm_lag1 -0.017 (p=0.723); temp_c_lag1 0.045 (p=0.534)

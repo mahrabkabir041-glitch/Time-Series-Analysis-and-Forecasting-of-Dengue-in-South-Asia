@@ -1,0 +1,4 @@
+period,years,mean_annual_cases,median_annual_cases,ratio_to_2010_2018_mean
+2010-2018 (before the shift),9,2966.8888888888887,1749.0,1.0
+"2019 (epidemic, before the definition change)",1,104954.0,104954.0,35.375102988540185
+2022-2024 (after the definition change),3,161586.66666666666,101214.0,54.46333607969441

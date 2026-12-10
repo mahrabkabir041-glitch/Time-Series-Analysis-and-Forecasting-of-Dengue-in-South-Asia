@@ -1,0 +1,43 @@
+origin,method,observed_peak,forecast_peak,peak_err,onset_err
+2019-03,SARIMA (Gaussian),Aug,Sep,1,0
+2019-03,SARIMA (recalibrated),Aug,Sep,1,0
+2019-03,ARIMA,Aug,Nov,3,-3
+2019-03,State-space (local level),Aug,Sep,1,0
+2019-03,Negative binomial AR,Aug,Aug,0,0
+2019-03,Prophet,Aug,Aug,0,0
+2019-03,Seasonal naive,Aug,Sep,1,0
+2020-03,SARIMA (Gaussian),Nov,Aug,-3,-3
+2020-03,SARIMA (recalibrated),Nov,Aug,-3,-3
+2020-03,ARIMA,Nov,Jan,2,-6
+2020-03,State-space (local level),Nov,Aug,-3,-3
+2020-03,Negative binomial AR,Nov,Aug,-3,-3
+2020-03,Prophet,Nov,Aug,-3,-3
+2020-03,Seasonal naive,Nov,Aug,-3,-3
+2021-03,SARIMA (Gaussian),Aug,Aug,0,0
+2021-03,SARIMA (recalibrated),Aug,Aug,0,0
+2021-03,ARIMA,Aug,Oct,2,-2
+2021-03,State-space (local level),Aug,Aug,0,0
+2021-03,Negative binomial AR,Aug,Aug,0,0
+2021-03,Prophet,Aug,Aug,0,0
+2021-03,Seasonal naive,Aug,Nov,3,3
+2022-03,SARIMA (Gaussian),Oct,Aug,-2,-2
+2022-03,SARIMA (recalibrated),Oct,Aug,-2,-2
+2022-03,ARIMA,Oct,Nov,1,-5
+2022-03,State-space (local level),Oct,Aug,-2,-2
+2022-03,Negative binomial AR,Oct,Aug,-2,-2
+2022-03,Prophet,Oct,Aug,-2,-2
+2022-03,Seasonal naive,Oct,Aug,-2,-2
+2023-03,SARIMA (Gaussian),Aug,Oct,2,0
+2023-03,SARIMA (recalibrated),Aug,Oct,2,0
+2023-03,ARIMA,Aug,Mar,7,-3
+2023-03,State-space (local level),Aug,Aug,0,0
+2023-03,Negative binomial AR,Aug,Sep,1,0
+2023-03,Prophet,Aug,Sep,1,0
+2023-03,Seasonal naive,Aug,Oct,2,2
+2024-03,SARIMA (Gaussian),Oct,Aug,-2,-2
+2024-03,SARIMA (recalibrated),Oct,Aug,-2,-2
+2024-03,ARIMA,Oct,Apr,-6,-5
+2024-03,State-space (local level),Oct,Aug,-2,-2
+2024-03,Negative binomial AR,Oct,Sep,-1,-2
+2024-03,Prophet,Oct,Sep,-1,-2
+2024-03,Seasonal naive,Oct,Aug,-2,-2

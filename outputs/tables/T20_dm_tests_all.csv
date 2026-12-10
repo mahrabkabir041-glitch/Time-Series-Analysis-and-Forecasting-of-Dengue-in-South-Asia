@@ -1,0 +1,94 @@
+Series,evaluation,reference,competitor,scale,DM_HLN,p_value,more_accurate
+Bangladesh monthly,"rolling-origin CV (60 forecasts, h<= 12)",SARIMA,ARIMA,log,1.9750892185203055,0.052942701456334215,n.s.
+Bangladesh monthly,"rolling-origin CV (60 forecasts, h<= 12)",SARIMA,ARIMA,cases,1.7662655297534164,0.0825244343663732,n.s.
+Bangladesh monthly,one-step test (37),SARIMA,ARIMA,log,5.311912909037815,5.775472505718013e-06,SARIMA
+Bangladesh monthly,"rolling-origin CV (60 forecasts, h<= 12)",SARIMA,SARIMA (draft spec),log,0.761150411823727,0.44959882794109324,n.s.
+Bangladesh monthly,"rolling-origin CV (60 forecasts, h<= 12)",SARIMA,SARIMA (draft spec),cases,-0.4006429116046551,0.6901301961697001,n.s.
+Bangladesh monthly,one-step test (37),SARIMA,SARIMA (draft spec),log,1.287284650400843,0.20621016626165198,n.s.
+Bangladesh monthly,"rolling-origin CV (60 forecasts, h<= 12)",SARIMA,Prophet,log,0.043173338934352594,0.9657091404300931,n.s.
+Bangladesh monthly,"rolling-origin CV (60 forecasts, h<= 12)",SARIMA,Prophet,cases,-0.7411163025238038,0.4615625854680665,n.s.
+Bangladesh monthly,one-step test (37),SARIMA,Prophet,log,4.869833600305357,2.2348855382564225e-05,SARIMA
+Bangladesh monthly,"rolling-origin CV (60 forecasts, h<= 12)",SARIMA,XGBoost,log,3.3167377349097453,0.0015626507348444143,SARIMA
+Bangladesh monthly,"rolling-origin CV (60 forecasts, h<= 12)",SARIMA,XGBoost,cases,1.208896163515162,0.2315252236407315,n.s.
+Bangladesh monthly,one-step test (37),SARIMA,XGBoost,log,2.577767103483722,0.014184156839352074,SARIMA
+Bangladesh monthly,"rolling-origin CV (60 forecasts, h<= 12)",SARIMA,Seasonal naive,log,0.9539609503279658,0.3439956382737194,n.s.
+Bangladesh monthly,"rolling-origin CV (60 forecasts, h<= 12)",SARIMA,Seasonal naive,cases,1.3081871930987619,0.19588362003104698,n.s.
+Bangladesh monthly,one-step test (37),SARIMA,Seasonal naive,log,4.245404457772217,0.00014641905300473014,SARIMA
+Bangladesh quarterly,"rolling-origin CV (20 forecasts, h<= 4)",SARIMA,ARIMA,log,-0.09494720870312508,0.9253509724266891,n.s.
+Bangladesh quarterly,"rolling-origin CV (20 forecasts, h<= 4)",SARIMA,ARIMA,cases,-0.42352656940712025,0.6766668812291389,n.s.
+Bangladesh quarterly,one-step test (12),SARIMA,ARIMA,log,1.4624965030687074,0.17158146387258702,n.s.
+Bangladesh quarterly,"rolling-origin CV (20 forecasts, h<= 4)",SARIMA,SARIMA (draft spec),log,-0.08056841654654036,0.9366277960540952,n.s.
+Bangladesh quarterly,"rolling-origin CV (20 forecasts, h<= 4)",SARIMA,SARIMA (draft spec),cases,0.16926654360171514,0.8673761007672213,n.s.
+Bangladesh quarterly,one-step test (12),SARIMA,SARIMA (draft spec),log,2.136827619640922,0.0559126384174439,n.s.
+Bangladesh quarterly,"rolling-origin CV (20 forecasts, h<= 4)",SARIMA,Prophet,log,-1.4586847903623026,0.16098604586256066,n.s.
+Bangladesh quarterly,"rolling-origin CV (20 forecasts, h<= 4)",SARIMA,Prophet,cases,-0.6630567410593007,0.5152586666656108,n.s.
+Bangladesh quarterly,one-step test (12),SARIMA,Prophet,log,2.0883400483647203,0.06081500543012057,n.s.
+Bangladesh quarterly,"rolling-origin CV (20 forecasts, h<= 4)",SARIMA,XGBoost,log,1.8985971176880803,0.07291261917587663,n.s.
+Bangladesh quarterly,"rolling-origin CV (20 forecasts, h<= 4)",SARIMA,XGBoost,cases,0.44970304801628974,0.6580128569306503,n.s.
+Bangladesh quarterly,one-step test (12),SARIMA,XGBoost,log,3.902078798536233,0.0024677346093075806,SARIMA
+Bangladesh quarterly,"rolling-origin CV (20 forecasts, h<= 4)",SARIMA,Seasonal naive,log,1.4620283612748346,0.16007731087219157,n.s.
+Bangladesh quarterly,"rolling-origin CV (20 forecasts, h<= 4)",SARIMA,Seasonal naive,cases,3.036585243519834,0.006788197721239164,SARIMA
+Bangladesh quarterly,one-step test (12),SARIMA,Seasonal naive,log,2.572023971327163,0.02595661950683216,SARIMA
+India annual,"rolling-origin CV (3 forecasts, h<= 1)",ARIMA,Prophet,log,-0.997098573744583,0.4237681114377301,n.s.
+India annual,"rolling-origin CV (3 forecasts, h<= 1)",ARIMA,Prophet,cases,-0.8949767622703048,0.46524298390805996,n.s.
+India annual,one-step test (3),ARIMA,Prophet,log,-1.0528238940531216,0.4028483764198427,n.s.
+India annual,"rolling-origin CV (3 forecasts, h<= 1)",ARIMA,XGBoost,log,0.28650073547067845,0.8014468614732305,n.s.
+India annual,"rolling-origin CV (3 forecasts, h<= 1)",ARIMA,XGBoost,cases,0.7213222989428371,0.5456372351089002,n.s.
+India annual,one-step test (3),ARIMA,XGBoost,log,0.5912729958334461,0.614263504198756,n.s.
+India annual,"rolling-origin CV (3 forecasts, h<= 1)",ARIMA,Naive,log,-1.0117452835335174,0.41815544825629264,n.s.
+India annual,"rolling-origin CV (3 forecasts, h<= 1)",ARIMA,Naive,cases,-0.9969385605746359,0.4238298843415448,n.s.
+India annual,one-step test (3),ARIMA,Naive,log,-1.0290617903864994,0.411625321455238,n.s.
+Nepal monthly,"rolling-origin CV (12 forecasts, h<= 6)",SARIMA,ARIMA,log,0.5319091813396429,0.6053649171814554,n.s.
+Nepal monthly,"rolling-origin CV (12 forecasts, h<= 6)",SARIMA,ARIMA,cases,-2.5940630685166783,0.024956786005887237,ARIMA
+Nepal monthly,one-step test (8),SARIMA,ARIMA,log,-0.3872276331388446,0.7100915685424317,n.s.
+Nepal monthly,"rolling-origin CV (12 forecasts, h<= 6)",SARIMA,SARIMA (draft spec),log,,,not computable
+Nepal monthly,"rolling-origin CV (12 forecasts, h<= 6)",SARIMA,SARIMA (draft spec),cases,-4.44943332968556,0.000979612831134928,SARIMA (draft spec)
+Nepal monthly,one-step test (8),SARIMA,SARIMA (draft spec),log,-1.076748563978313,0.31729583034575265,n.s.
+Nepal monthly,"rolling-origin CV (12 forecasts, h<= 6)",SARIMA,Prophet,log,,,not computable
+Nepal monthly,"rolling-origin CV (12 forecasts, h<= 6)",SARIMA,Prophet,cases,,,not computable
+Nepal monthly,one-step test (8),SARIMA,Prophet,log,4.522248365027435,0.0027248205620585453,SARIMA
+Nepal monthly,"rolling-origin CV (12 forecasts, h<= 6)",SARIMA,XGBoost,log,-1.2613741031340109,0.23326776309125447,n.s.
+Nepal monthly,"rolling-origin CV (12 forecasts, h<= 6)",SARIMA,XGBoost,cases,-7.353820521268176,1.4413058505906431e-05,XGBoost
+Nepal monthly,one-step test (8),SARIMA,XGBoost,log,-0.9973916603721505,0.3517954721922251,n.s.
+Nepal monthly,"rolling-origin CV (12 forecasts, h<= 6)",SARIMA,Seasonal naive,log,-1.5964719553237607,0.13868973918717564,n.s.
+Nepal monthly,"rolling-origin CV (12 forecasts, h<= 6)",SARIMA,Seasonal naive,cases,-4.914469180337319,0.00046089315041284167,Seasonal naive
+Nepal monthly,one-step test (8),SARIMA,Seasonal naive,log,-0.16342221446552155,0.8748041563372265,n.s.
+Nepal annual,"rolling-origin CV (3 forecasts, h<= 1)",ARIMA,Prophet,log,-8.007432503174991,0.015240386012728048,Prophet
+Nepal annual,"rolling-origin CV (3 forecasts, h<= 1)",ARIMA,Prophet,cases,-2.1032855727341158,0.1701456162811297,n.s.
+Nepal annual,one-step test (3),ARIMA,Prophet,log,-21.308602110378782,0.0021951199324376984,Prophet
+Nepal annual,"rolling-origin CV (3 forecasts, h<= 1)",ARIMA,XGBoost,log,-0.9209441888016966,0.45430147168678864,n.s.
+Nepal annual,"rolling-origin CV (3 forecasts, h<= 1)",ARIMA,XGBoost,cases,-0.9815264328565955,0.42982615557947657,n.s.
+Nepal annual,one-step test (3),ARIMA,XGBoost,log,-1.5446650273779492,0.26243467192987086,n.s.
+Nepal annual,"rolling-origin CV (3 forecasts, h<= 1)",ARIMA,Naive,log,-2.1543826879989525,0.16402327977014086,n.s.
+Nepal annual,"rolling-origin CV (3 forecasts, h<= 1)",ARIMA,Naive,cases,-1.8183293359610915,0.21063882316566732,n.s.
+Nepal annual,one-step test (3),ARIMA,Naive,log,-2.1617186610377463,0.16316909248369416,n.s.
+Sri Lanka monthly,"rolling-origin CV (60 forecasts, h<= 12)",SARIMA,ARIMA,log,-2.011687111465344,0.04882714364940793,ARIMA
+Sri Lanka monthly,"rolling-origin CV (60 forecasts, h<= 12)",SARIMA,ARIMA,cases,-2.263649847083707,0.02728759657992484,ARIMA
+Sri Lanka monthly,one-step test (35),SARIMA,ARIMA,log,-1.3620382929763415,0.18214219374188598,n.s.
+Sri Lanka monthly,"rolling-origin CV (60 forecasts, h<= 12)",SARIMA,SARIMA (draft spec),log,-4.030558287669317,0.00016166808357527199,SARIMA (draft spec)
+Sri Lanka monthly,"rolling-origin CV (60 forecasts, h<= 12)",SARIMA,SARIMA (draft spec),cases,-2.3332127447792272,0.02306546563147859,SARIMA (draft spec)
+Sri Lanka monthly,one-step test (35),SARIMA,SARIMA (draft spec),log,-1.074976092652688,0.2899550937310061,n.s.
+Sri Lanka monthly,"rolling-origin CV (60 forecasts, h<= 12)",SARIMA,Prophet,log,2.540895972684878,0.013707034055006909,SARIMA
+Sri Lanka monthly,"rolling-origin CV (60 forecasts, h<= 12)",SARIMA,Prophet,cases,3.9518310934826237,0.00020989280655194162,SARIMA
+Sri Lanka monthly,one-step test (35),SARIMA,Prophet,log,7.6971882283601865,5.972873849710407e-09,SARIMA
+Sri Lanka monthly,"rolling-origin CV (60 forecasts, h<= 12)",SARIMA,XGBoost,log,-1.2035241839630093,0.2335803588351389,n.s.
+Sri Lanka monthly,"rolling-origin CV (60 forecasts, h<= 12)",SARIMA,XGBoost,cases,-0.5578471049859591,0.5790594405014616,n.s.
+Sri Lanka monthly,one-step test (35),SARIMA,XGBoost,log,1.5612279113959993,0.12773096027602127,n.s.
+Sri Lanka monthly,"rolling-origin CV (60 forecasts, h<= 12)",SARIMA,Seasonal naive,log,1.842747811425139,0.07039159997073303,n.s.
+Sri Lanka monthly,"rolling-origin CV (60 forecasts, h<= 12)",SARIMA,Seasonal naive,cases,1.2232522790104927,0.2260977678879145,n.s.
+Sri Lanka monthly,one-step test (35),SARIMA,Seasonal naive,log,4.145471223991832,0.0002129958719867446,SARIMA
+Sri Lanka quarterly,"rolling-origin CV (20 forecasts, h<= 4)",SARIMA,ARIMA,log,0.029881227010212723,0.9764734258675126,n.s.
+Sri Lanka quarterly,"rolling-origin CV (20 forecasts, h<= 4)",SARIMA,ARIMA,cases,-0.45401753772744363,0.6549597901517386,n.s.
+Sri Lanka quarterly,one-step test (12),SARIMA,ARIMA,log,1.0785549343260425,0.30386913470705795,n.s.
+Sri Lanka quarterly,"rolling-origin CV (20 forecasts, h<= 4)",SARIMA,SARIMA (draft spec),log,0.09077731054902843,0.9286197303184945,n.s.
+Sri Lanka quarterly,"rolling-origin CV (20 forecasts, h<= 4)",SARIMA,SARIMA (draft spec),cases,-0.6693909376079288,0.5112992436469876,n.s.
+Sri Lanka quarterly,one-step test (12),SARIMA,SARIMA (draft spec),log,2.0063403489878,0.07003870595706793,n.s.
+Sri Lanka quarterly,"rolling-origin CV (20 forecasts, h<= 4)",SARIMA,Prophet,log,0.824219098237876,0.4200420530385282,n.s.
+Sri Lanka quarterly,"rolling-origin CV (20 forecasts, h<= 4)",SARIMA,Prophet,cases,0.4986600484897804,0.6237426748559363,n.s.
+Sri Lanka quarterly,one-step test (12),SARIMA,Prophet,log,2.392403743396531,0.03570925094806688,SARIMA
+Sri Lanka quarterly,"rolling-origin CV (20 forecasts, h<= 4)",SARIMA,XGBoost,log,3.6361532916654062,0.0017576932447069167,SARIMA
+Sri Lanka quarterly,"rolling-origin CV (20 forecasts, h<= 4)",SARIMA,XGBoost,cases,1.6298447692346214,0.11960104361570004,n.s.
+Sri Lanka quarterly,one-step test (12),SARIMA,XGBoost,log,2.3965598999529742,0.035447670907865075,SARIMA
+Sri Lanka quarterly,"rolling-origin CV (20 forecasts, h<= 4)",SARIMA,Seasonal naive,log,1.7732328024651587,0.09222131697731827,n.s.
+Sri Lanka quarterly,"rolling-origin CV (20 forecasts, h<= 4)",SARIMA,Seasonal naive,cases,1.3412356851176352,0.19565779920616785,n.s.
+Sri Lanka quarterly,one-step test (12),SARIMA,Seasonal naive,log,2.2689035301990184,0.04439292855361476,SARIMA

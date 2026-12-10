@@ -1,0 +1,7 @@
+rule,selected,mean_rank_ARIMA,mean_rank_SARIMA,mean_rank_Prophet,mean_rank_XGBoost
+"Primary: 5 series, equal weight, gate p > 0.05",SARIMA,2.2,2.2,2.8,2.8
+Each country weighted equally,SARIMA,2.33,2.17,3.0,2.5
+One resolution per country (monthly series only),SARIMA,2.67,2.0,3.0,2.33
+"Without Nepal (only one 7-month window), countries weighted equally",SARIMA,2.0,2.25,2.5,3.25
+Gate at p > 0.01 instead of 0.05,SARIMA,2.2,2.2,2.8,2.8
+No residual gate,ARIMA = SARIMA,2.2,2.2,2.8,2.8

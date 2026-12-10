@@ -1,0 +1,5 @@
+model,mean_rank,first_places,beats_naive,comparisons,series_adequate,adequate_in_all
+ARIMA,2.066666666666667,6,10,15,4,False
+SARIMA,2.3333333333333335,2,11,15,5,True
+XGBoost,2.7333333333333334,3,8,15,3,False
+Prophet,2.8666666666666667,4,8,15,1,False

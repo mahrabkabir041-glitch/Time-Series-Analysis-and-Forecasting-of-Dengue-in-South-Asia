@@ -1,0 +1,16 @@
+series,comparison,ARIMA,SARIMA,Prophet,XGBoost
+Bangladesh monthly,Multi-step test,4.0,2.0,1.0,3.0
+Bangladesh monthly,One-step test,2.0,1.0,4.0,3.0
+Bangladesh monthly,Rolling-origin CV,4.0,2.0,1.0,3.0
+Bangladesh quarterly,Multi-step test,3.0,2.0,1.0,4.0
+Bangladesh quarterly,One-step test,1.0,2.0,3.0,4.0
+Bangladesh quarterly,Rolling-origin CV,2.0,3.0,1.0,4.0
+Nepal monthly,Multi-step test,2.0,3.0,4.0,1.0
+Nepal monthly,One-step test,1.0,3.0,4.0,2.0
+Nepal monthly,Rolling-origin CV,2.0,3.0,4.0,1.0
+Sri Lanka monthly,Multi-step test,1.0,3.0,4.0,2.0
+Sri Lanka monthly,One-step test,1.0,2.0,4.0,3.0
+Sri Lanka monthly,Rolling-origin CV,1.0,3.0,4.0,2.0
+Sri Lanka quarterly,Multi-step test,4.0,3.0,2.0,1.0
+Sri Lanka quarterly,One-step test,2.0,1.0,3.0,4.0
+Sri Lanka quarterly,Rolling-origin CV,1.0,2.0,3.0,4.0

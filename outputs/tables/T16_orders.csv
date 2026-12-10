@@ -1,0 +1,8 @@
+Series,d,D,Fs_train,ARIMA_acf_pacf,ARIMA_selected,SARIMA_acf_pacf,SARIMA_selected,ARIMA_note,SARIMA_note
+Bangladesh monthly,0,1,0.7403842458369179,"(3, 0, 3)","(3, 0, 0)","(1, 0, 5)x(1, 1, 1, 12)","(1, 0, 0)x(0, 1, 1, 12)",no admissible order: no order passed Ljung-Box: AICc-best converged order used,
+Bangladesh quarterly,1,1,0.7298633270728985,"(2, 1, 2)","(2, 1, 2)","(1, 1, 1)x(2, 1, 1, 4)","(0, 1, 0)x(1, 1, 1, 4)",no admissible order: AICc-best Ljung-Box-adequate order used,
+India annual,1,0,,"(1, 1, 1)","(1, 1, 0)",n/a,n/a,,
+Nepal monthly,1,1,0.9520528706021973,"(1, 1, 1)","(2, 1, 1)","(1, 1, 1)x(0, 1, 1, 12)","(0, 1, 0)x(0, 1, 0, 12)",,
+Nepal annual,0,0,,"(1, 0, 1)","(0, 0, 0)",n/a,n/a,,
+Sri Lanka monthly,0,0,0.16557051545500023,"(3, 0, 6)","(3, 0, 3)","(3, 0, 6)x(1, 0, 0, 12)","(0, 0, 4)x(1, 0, 0, 12)",no admissible order: AICc-best Ljung-Box-adequate order used,
+Sri Lanka quarterly,0,0,0.0,"(1, 0, 2)","(1, 0, 0)","(1, 0, 2)x(1, 0, 0, 4)","(1, 0, 0)x(0, 0, 1, 4)",,
