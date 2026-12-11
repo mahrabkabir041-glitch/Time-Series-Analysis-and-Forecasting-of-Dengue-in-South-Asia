@@ -20,8 +20,6 @@ GitHub mirror: https://github.com/mahrabkabir041-glitch/Time-Series-Analysis-and
 | `outputs/tables/` | Result tables T01–T44 (CSV) written by the notebook. |
 | `outputs/figures/` | Figures (PNG) written by the notebook. |
 | `outputs/key_results.json` | Key numbers used in the manuscript. |
-| `manuscript_build_scripts/` | Scripts that generate the manuscripts from the output tables (Python + Node.js `docx`). They are included for transparency; their file paths must be adapted before use. |
-| `dengue_notebook_readable.html` | The executed notebook as a web page with the code hidden: text, tables and figures only. |
 | `requirements.txt` | Python package versions used (Python 3.13). |
 
 ## How to reproduce
